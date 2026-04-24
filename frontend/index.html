@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBoost - Inicio</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <a href="index.html" class="logo"><span>●</span> JobBoost</a>
+        </div>
+
+        <div class="header-center">
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="vacantes.html">Vacantes</a></li>
+                    <li><a href="foros.html">Foros</a></li>
+                    <li><a href="recursos.html">Recursos</a></li>
+                    <li><a href="valorar.html">Valorar Empresas</a></li>
+                    <li><a href="perfil.html">Mi Perfil</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="header-right">
+            <div class="avatar-circle"></div>
+            <span class="user-label">Postulante</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <div class="search-container">
+                <div style="position: relative; flex: 2; display: flex; align-items: center;">
+                    <i class="fa-solid fa-magnifying-glass" style="position: absolute; left: 15px; color: #888;"></i>
+                    <input type="text" id="index-search-input" placeholder="Buscar por cargo o palabra clave" style="padding-left: 45px; width: 100%;">
+                </div>
+                <div style="position: relative; flex: 1; display: flex; align-items: center;">
+                    <i class="fa-solid fa-location-dot" style="position: absolute; left: 15px; color: #888; z-index: 10;"></i>
+                    <select id="index-location-select" style="padding-left: 45px; width: 100%; border: none; outline: none; font-size: 1rem; color: #333; background: transparent; cursor: pointer; appearance: none; -webkit-appearance: none;">
+                        <option value="">Todas las ubicaciones</option>
+                        <option value="Ahuachapán">Ahuachapán</option>
+                        <option value="Cabañas">Cabañas</option>
+                        <option value="Chalatenango">Chalatenango</option>
+                        <option value="Cuscatlán">Cuscatlán</option>
+                        <option value="La Libertad">La Libertad</option>
+                        <option value="La Paz">La Paz</option>
+                        <option value="La Unión">La Unión</option>
+                        <option value="Morazán">Morazán</option>
+                        <option value="San Miguel">San Miguel</option>
+                        <option value="San Salvador">San Salvador</option>
+                        <option value="San Vicente">San Vicente</option>
+                        <option value="Santa Ana">Santa Ana</option>
+                        <option value="Sonsonate">Sonsonate</option>
+                        <option value="Usulután">Usulután</option>
+                    </select>
+                    <i class="fa-solid fa-chevron-down" style="position: absolute; right: 15px; color: #888; pointer-events: none;"></i>
+                </div>
+                <button id="index-search-btn" class="btn-primary">Buscar</button>
+            </div>
+        </section>
+
+        <section class="stats-bar" id="index-stats-bar">
+            <div class="stat-item" style="background: white; padding: 20px; border: 1px solid #ddd; border-radius: 8px; display: flex; align-items: center; gap: 15px; min-width: 200px;">
+                <i class="fa-solid fa-users" style="font-size: 2rem; color: #333;"></i>
+                <div style="text-align: left;">
+                    <small style="color: #777;">Activos</small><br>
+                    <strong>50,000,080</strong>
+                </div>
+            </div>
+            <div class="stat-item" style="background: white; padding: 20px; border: 1px solid #ddd; border-radius: 8px; display: flex; align-items: center; gap: 15px; min-width: 200px;">
+                <i class="fa-solid fa-briefcase" style="font-size: 2rem; color: #333;"></i>
+                <div style="text-align: left;">
+                    <small style="color: #777;">Empleos</small><br>
+                    <strong>8,000</strong>
+                </div>
+            </div>
+            <div class="stat-item" style="background: white; padding: 20px; border: 1px solid #ddd; border-radius: 8px; display: flex; align-items: center; gap: 15px; min-width: 200px;">
+                <i class="fa-solid fa-building" style="font-size: 2rem; color: #333;"></i>
+                <div style="text-align: left;">
+                    <small style="color: #777;">Empresas</small><br>
+                    <strong>44,000</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="container" id="index-search-results-section" style="display: none; padding-top: 20px;">
+            <h2 style="margin-bottom: 20px;">Resultados de Búsqueda</h2>
+            <div id="index-vacantes-lista" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px;"></div>
+        </section>
+
+        <section class="container" id="index-steps-section">
+            <div class="steps-grid">
+                <div class="step">
+                    <span style="background: #e0e7ff; color: #4338ca; width: 60px; height: 40px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.8rem; font-weight: bold; border-radius: 4px;">1</span>
+                    <h3>Crea tu cuenta</h3>
+                    <p>Ingresa tu nombre y un correo electrónico para poder crear tu cuenta.</p>
+                </div>
+                <div class="step">
+                    <span style="background: #e0e7ff; color: #4338ca; width: 60px; height: 40px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.8rem; font-weight: bold; border-radius: 4px;">2</span>
+                    <h3>Completa tu CV</h3>
+                    <p>Completa la información solicitada: datos personales, experiencia y formación.</p>
+                </div>
+                <div class="step">
+                    <span style="background: #e0e7ff; color: #4338ca; width: 60px; height: 40px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.8rem; font-weight: bold; border-radius: 4px;">3</span>
+                    <h3>Explora ofertas</h3>
+                    <p>Encuentra ofertas de empleo que se ajusten perfectamente a tu perfil profesional.</p>
+                </div>
+                <div class="step">
+                    <span style="background: #e0e7ff; color: #4338ca; width: 60px; height: 40px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.8rem; font-weight: bold; border-radius: 4px;">4</span>
+                    <h3>Postúlate en oferta</h3>
+                    <p>Aplica a las vacantes de tu interés de forma rápida y sencilla con un solo clic.</p>
+                </div>
+                <div class="step">
+                    <span style="background: #e0e7ff; color: #4338ca; width: 60px; height: 40px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.8rem; font-weight: bold; border-radius: 4px;">5</span>
+                    <h3>Retroalimentación</h3>
+                    <p>Recibe seguimiento directo de un gestor de empleo sobre tu proceso de selección.</p>
+                </div>
+                <div class="step">
+                    <span style="background: #e0e7ff; color: #4338ca; width: 60px; height: 40px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.8rem; font-weight: bold; border-radius: 4px;">6</span>
+                    <h3>Fase de selección</h3>
+                    <p>La empresa se contactará contigo para las entrevistas y pruebas finales.</p>
+                </div>
+            </div>
+        </section>                  
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

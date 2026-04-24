@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBoost - Detalle de Empresa</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <a href="index.html" class="logo"><span>●</span> JobBoost</a>
+        </div>
+
+        <div class="header-center">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="vacantes.html">Vacantes</a></li>
+                    <li><a href="foros.html">Foros</a></li>
+                    <li><a href="recursos.html">Recursos</a></li>
+                    <li><a href="valorar.html" class="active">Valorar Empresas</a></li>
+                    <li><a href="perfil.html">Mi Perfil</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="header-right">
+            <div class="avatar-circle"></div>
+            <span class="user-label">Postulante</span>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="company-banner" style="display: flex; align-items: center; gap: 25px; margin-bottom: 30px;">
+            <div class="bg-diana" style="width:100px; height:100px; border-radius:12px; display:flex; align-items:center; justify-content:center; color:white; font-weight:bold; font-size: 1.2rem;">
+                LOGO
+            </div>
+            <div class="banner-details">
+                <h2 style="font-size: 1.8rem;">Cargando nombre...</h2>
+                <p style="color: #666;">Cargando descripción...</p>
+            </div>
+        </section>
+
+        <nav class="company-tabs">
+            <button class="tab-btn active">Empresa</button>
+            <button class="tab-btn">Ofertas</button>
+            <button class="tab-btn">Evaluaciones</button>
+        </nav>
+
+        <section class="tab-container">
+            
+            <div class="tab-content" id="info-empresa" style="display: block;">
+                <div style="background: white; padding: 40px; border-radius: 10px; border: 1px solid #ddd;">
+                    <h3 style="margin-bottom: 15px; color: var(--azul-jobboost);">Sobre la empresa</h3>
+                    <p id="texto-dinamico-empresa" style="font-size: 1.1rem; color: #444; line-height: 1.8;">
+                        Selecciona una empresa para ver su información detallada.
+                    </p>
+                </div>
+            </div>
+
+            <div class="tab-content" id="ofertas-empresa" style="display: none;">
+                <div id="lista-ofertas-empresa">
+                    <p style="color:#888;">Cargando ofertas...</p>
+                </div>
+            </div>
+
+            <div class="tab-content" id="evaluaciones-empresa" style="display: none;">
+                
+                <div style="background: #f8f9fa; padding: 25px; border-radius: 8px; border: 1px solid #eaeaea; margin-bottom: 30px;">
+                    <h4 style="margin-bottom: 15px; color: var(--azul-jobboost);">Calificar a esta empresa</h4>
+                    
+                    <div style="margin-bottom: 15px;">
+                        <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+                            <input type="checkbox" id="check-trabajado" style="width: 18px; height: 18px;">
+                            <span>Confirmo que he trabajado o me encuentro trabajando actualmente en esta empresa.</span>
+                        </label>
+                    </div>
+
+                    <form id="form-evaluacion" style="display: none;">
+                        <div style="margin-bottom: 15px;">
+                            <label>Calificación (1 a 5 estrellas):</label>
+                            <select id="evaluacion-estrellas" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px; margin-top: 5px;">
+                                <option value="5">5 - Excelente</option>
+                                <option value="4">4 - Muy buena</option>
+                                <option value="3">3 - Regular</option>
+                                <option value="2">2 - Mala</option>
+                                <option value="1">1 - Pésima</option>
+                            </select>
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <textarea id="evaluacion-comentario" rows="3" required placeholder="Escribe tu opinión sobre el ambiente laboral, beneficios, etc..." style="width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-family: inherit; resize: vertical;"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width: 100%;">Publicar Evaluación</button>
+                        <div id="estado-evaluacion" style="margin-top: 10px; font-weight: bold; text-align: center;"></div>
+                    </form>
+                </div>
+
+                <div id="lista-evaluaciones-empresa">
+                    <p style="color:#888;">Cargando evaluaciones...</p>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

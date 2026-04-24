@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBoost - Gestión Corporativa</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <a href="index.html" class="logo"><span>●</span> JobBoost</a>
+        </div>
+        <div class="header-center">
+            <nav>
+                <ul>
+                    <li><a href="index-empresa.html">Inicio</a></li>
+                    <li><a href="publicar.html">Publicar Empleo</a></li>
+                    <li><a href="solicitudes.html">Solicitudes</a></li>
+                    <li><a href="valorar.html">Valorar Empresas</a></li>
+                    <li><a href="perfil-empresa.html">Mi Perfil</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="header-right">
+            <div class="avatar-circle" style="border: 2px solid #2ecc71;"></div>
+            <span class="user-label">empresa</span>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="company-admin-banner" style="display: flex; align-items: center; gap: 30px; margin-bottom: 40px;">
+            <div style="background-color: #e30613; padding: 15px; border-radius: 8px; border: 4px solid #fecb00;">
+                <h1 style="color: white; font-family: 'Arial Black', sans-serif; margin: 0; font-style: italic; font-size: 1.5rem;">DIANA</h1>
+            </div>
+            <div>
+                <h2 style="font-size: 1.8rem; font-weight: bold;">PRODUCTOS ALIMENTICIOS DIANA, S.A. DE C.V. <span style="font-size: 1.2rem; color: #333; margin-left: 10px;"><i class="fa-solid fa-star" style="color: #fecb00;"></i> 4.5</span></h2>
+            </div>
+        </section>
+
+        <nav class="company-tabs" style="display: flex; gap: 10px; margin-bottom: 40px;">
+            <button class="tab-btn active" onclick="openTab(event, 'tab-empresa')" style="flex: 1; padding: 12px; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; background-color: #1d4ed8; color: white;">Empresa</button>
+            <button class="tab-btn" onclick="openTab(event, 'tab-ofertas')" style="flex: 1; padding: 12px; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; background-color: #a5b4fc; color: white;">Ofertas</button>
+            <button class="tab-btn" onclick="openTab(event, 'tab-evaluaciones')" style="flex: 1; padding: 12px; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; background-color: #a5b4fc; color: white;">Evaluaciones</button>
+        </nav>
+
+        <section class="admin-content">
+            
+            <div id="tab-empresa" class="tab-content-admin" style="display: block;">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 30px;">
+                    <div style="flex: 1; padding-right: 40px;">
+                        <h4 style="color: #666; margin-bottom: 10px;">¿Cómo es trabajar en DIANA?</h4>
+                        <p id="text-cultura" style="line-height: 1.6; color: #444;">Nuestra convicción de crecer con equipos ganadores nos impulsa a buscar líderes como tú, comprometidos con el resultado final, persiguiendo la excelencia en cada acción...</p>
+                    </div>
+                    <button class="btn-edit" onclick="editarTexto('text-cultura')" style="font-weight: bold; cursor: pointer; background: none; border: none; color: #333;">Editar</button>
+                </div>
+                <div style="display: flex; justify-content: space-between;">
+                    <div style="flex: 1; padding-right: 40px;">
+                        <h4 style="color: #666; margin-bottom: 10px;">Nuestro Propósito</h4>
+                        <p id="text-proposito" style="line-height: 1.6; color: #444;">En Diana nacimos para estar cerca de ti. Y esa frase, que parece tan simple, nos mueve a los más de 4,000 colaboradores en la región...</p>
+                    </div>
+                    <button class="btn-edit" onclick="editarTexto('text-proposito')" style="font-weight: bold; cursor: pointer; background: none; border: none; color: #333;">Editar</button>
+                </div>
+            </div>
+
+            <div id="tab-ofertas" class="tab-content-admin" style="display: none;">
+                <article class="job-card" style="display: flex; border: 1px solid #eee; padding: 25px; border-radius: 8px; margin-bottom: 20px;">
+                    <div style="flex: 1;">
+                        <h4 style="font-size: 1.1rem; margin-bottom: 10px;">Encargado de TI</h4>
+                        <p style="color: #555; font-size: 0.9rem;"><i class="fa-solid fa-location-dot"></i> San Salvador</p>
+                        <p style="color: #2ecc71; font-weight: bold; font-size: 0.8rem; margin-top: 10px;">VACANTE ACTIVA</p>
+                    </div>
+                    <div style="flex: 2; text-align: center; padding: 0 20px;">
+                        <h4 style="font-weight: bold; margin-bottom: 10px;">Funciones</h4>
+                        <p style="font-size: 0.85rem; color: #666;">Administrar y dar mantenimiento a la red, servidores y bases de datos corporativas.</p>
+                    </div>
+                    <div style="flex: 1; display: flex; flex-direction: column; gap: 10px; align-items: flex-end;">
+                        <button style="width: 100px; padding: 8px; border-radius: 4px; border: 1px solid #ddd; cursor: pointer;">Editar</button>
+                        <button style="width: 100px; padding: 8px; border-radius: 4px; border: 1px solid #ff4d4d; color: #ff4d4d; background: none; cursor: pointer;">Eliminar</button>
+                    </div>
+                </article>
+            </div>
+
+            <div id="tab-evaluaciones" class="tab-content-admin" style="display: none;">
+                <div style="background: white; border: 1px solid #eee; padding: 25px; border-radius: 8px; margin-bottom: 20px;">
+                    <div style="color: #fecb00; margin-bottom: 10px;">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <strong style="color: #333; margin-left: 10px;">Programador BackEnd</strong>
+                    </div>
+                    <p style="color: #666; font-style: italic; font-size: 0.95rem;">"Duis nam pulvinar tristique habitasse proin sit velit interdum nunc. Ullamcorper integer id senectus; porta odio eu."</p>
+                </div>
+                <div style="background: white; border: 1px solid #eee; padding: 25px; border-radius: 8px; margin-bottom: 20px;">
+                    <div style="color: #fecb00; margin-bottom: 10px;">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <strong style="color: #333; margin-left: 10px;">Montacarguista</strong>
+                    </div>
+                    <p style="color: #666; font-style: italic; font-size: 0.95rem;">"Duis nam pulvinar tristique habitasse proin sit velit interdum nunc. Ullamcorper integer id senectus; porta odio eu."</p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content-admin");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+            }
+            tablinks = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+                tablinks[i].style.backgroundColor = "#a5b4fc";
+            }
+            document.getElementById(tabName).style.display = "block";
+            evt.currentTarget.classList.add("active");
+            evt.currentTarget.style.backgroundColor = "#1d4ed8";
+        }
+
+        function editarTexto(id) {
+            const p = document.getElementById(id);
+            const nuevoTexto = prompt("Edita el contenido:", p.innerText);
+            if (nuevoTexto) p.innerText = nuevoTexto;
+        }
+    </script>
+</body>
+</html>

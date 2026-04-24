@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBoost - Crear Cuenta Empresa</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="login-body">
+
+    <main class="login-container" style="padding: 50px 0;">
+        <div class="login-box" style="max-width: 500px;"> <div class="login-header">
+                <h1 class="logo" style="margin-bottom: 10px;"><span>●</span> JobBoost</h1>
+                <h2 style="font-size: 1.8rem; margin-bottom: 5px;">Empieza en JobBoost</h2>
+                <p style="color: #666; font-size: 0.9rem; margin-bottom: 25px;">Registra tu empresa para encontrar al mejor talento.</p>
+            </div>
+
+            <form id="form-registro-empresa" class="login-form">
+                <div class="input-group">
+                    <label for="emp-nombre">Nombre de la empresa</label>
+                    <input type="text" id="emp-nombre" placeholder="Nombre legal de la compañía" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="emp-nit">Número de Identificación Tributaria (NIT)</label>
+                    <input type="text" id="emp-nit" placeholder="0000-000000-000-0" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="emp-sector">Sector o Industria</label>
+                    <input type="text" id="emp-sector" placeholder="Ej. Tecnología, Alimentos, Textil" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="emp-ubicacion">Ubicación</label>
+                    <input type="text" id="emp-ubicacion" placeholder="Dirección de la oficina central" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="emp-email">Correo Electrónico Corporativo</label>
+                    <input type="email" id="emp-email" placeholder="rrhh@empresa.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="emp-tel">Teléfono de Contacto</label>
+                    <input type="tel" id="emp-tel" placeholder="2200-0000" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="emp-horario">Horario Laboral</label>
+                    <input type="text" id="emp-horario" placeholder="Ej. Lunes a Viernes 8:00 AM - 5:00 PM" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="emp-pass">Contraseña</label>
+                    <input type="password" id="emp-pass" placeholder="Crea una contraseña segura" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="emp-confirm-pass">Confirmar Contraseña</label>
+                    <input type="password" id="emp-confirm-pass" placeholder="Repite tu contraseña" required>
+                </div>
+
+                <div id="emp-mensaje" style="text-align:center; margin-bottom: 10px; color: green; font-weight: 500;"></div>
+                <button type="button" id="btn-registro-empresa" class="btn-primary btn-block" style="margin-top: 15px;">
+                    Registrarse
+                </button>
+            </form>
+
+            <footer class="login-footer">
+                <p>Ya tienes cuenta? <a href="login.html">Inicia sesion aquí!</a></p>
+            </footer>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

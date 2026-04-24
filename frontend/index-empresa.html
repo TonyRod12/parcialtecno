@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBoost - Panel de Control Empresa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <a href="index-empresa.html" class="logo"><span>●</span> JobBoost</a>
+        </div>
+        <div class="header-center">
+            <nav>
+                <ul>
+                    <li><a href="index-empresa.html" class="active">Inicio</a></li>
+                    <li><a href="publicar.html">Publicar Empleo</a></li>
+                    <li><a href="solicitudes.html">Solicitudes</a></li>
+                    <li><a href="gestion-empresa.html">Valorar empresa</a></li>
+                    <li><a href="perfil-empresa.html">Mi Perfil</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="header-right">
+            <div class="avatar-circle" style="border: 2px solid #2ecc71;"></div>
+            <span class="user-label">empresa</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="welcome-section" style="text-align: center; margin-top: 40px; margin-bottom: 50px;">
+            <h1 style="font-size: 2.5rem; color: #1e293b;">Bienvenido al Panel de Reclutamiento</h1>
+            <p style="color: #64748b; font-size: 1.1rem; margin-top: 10px;">Gestiona tus vacantes y encuentra al mejor talento para tu equipo.</p>
+        </section>
+
+        <section class="stats-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 50px;">
+            <div class="stat-card" style="background: white; padding: 30px; border-radius: 12px; border: 1px solid #e2e8f0; text-align: center; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);">
+                <div style="font-size: 2rem; color: #1d4ed8; margin-bottom: 10px;"><i class="fa-solid fa-briefcase"></i></div>
+                <h3 style="font-size: 2rem; margin: 0;">12</h3>
+                <p style="color: #64748b; font-weight: 500;">Vacantes Activas</p>
+            </div>
+            <div class="stat-card" style="background: white; padding: 30px; border-radius: 12px; border: 1px solid #e2e8f0; text-align: center; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);">
+                <div style="font-size: 2rem; color: #2ecc71; margin-bottom: 10px;"><i class="fa-solid fa-users"></i></div>
+                <h3 style="font-size: 2rem; margin: 0;">45</h3>
+                <p style="color: #64748b; font-weight: 500;">Nuevas Solicitudes</p>
+            </div>
+            <div class="stat-card" style="background: white; padding: 30px; border-radius: 12px; border: 1px solid #e2e8f0; text-align: center; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);">
+                <div style="font-size: 2rem; color: #fecb00; margin-bottom: 10px;"><i class="fa-solid fa-star"></i></div>
+                <h3 style="font-size: 2rem; margin: 0;">4.5</h3>
+                <p style="color: #64748b; font-weight: 500;">Calificación Empresa</p>
+            </div>
+        </section>
+
+        <section class="steps-section">
+            <h2 style="text-align: center; margin-bottom: 40px; color: #1e293b;">¿Qué deseas hacer hoy?</h2>
+            
+            <div class="steps-container" style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+                <div class="step-card" onclick="location.href='publicar.html'" style="flex: 1; min-width: 280px; background: white; padding: 30px; border-radius: 15px; border-bottom: 5px solid #1d4ed8; cursor: pointer; transition: transform 0.3s;">
+                    <div style="background: #eff6ff; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #1d4ed8; font-weight: bold; margin-bottom: 20px;">1</div>
+                    <h3>Publicar Vacante</h3>
+                    <p style="color: #64748b; font-size: 0.9rem; margin-top: 10px;">Crea nuevas oportunidades laborales y llega a miles de candidatos.</p>
+                </div>
+
+                <div class="step-card" onclick="location.href='solicitudes.html'" style="flex: 1; min-width: 280px; background: white; padding: 30px; border-radius: 15px; border-bottom: 5px solid #2ecc71; cursor: pointer; transition: transform 0.3s;">
+                    <div style="background: #f0fdf4; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #2ecc71; font-weight: bold; margin-bottom: 20px;">2</div>
+                    <h3>Revisar Solicitudes</h3>
+                    <p style="color: #64748b; font-size: 0.9rem; margin-top: 10px;">Evalúa los perfiles de los aplicantes y gestiona sus estados.</p>
+                </div>
+
+                <div class="step-card" onclick="location.href='gestion-empresa.html'" style="flex: 1; min-width: 280px; background: white; padding: 30px; border-radius: 15px; border-bottom: 5px solid #fecb00; cursor: pointer; transition: transform 0.3s;">
+                    <div style="background: #fefce8; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fecb00; font-weight: bold; margin-bottom: 20px;">3</div>
+                    <h3>Actualizar Perfil</h3>
+                    <p style="color: #64748b; font-size: 0.9rem; margin-top: 10px;">Mejora tu marca empleadora editando tu cultura y propósito.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

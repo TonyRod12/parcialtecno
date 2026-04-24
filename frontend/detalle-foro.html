@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBoost - Detalle de Foro</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <a href="index.html" class="logo"><span>●</span> JobBoost</a>
+        </div>
+
+        <div class="header-center">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="vacantes.html">Vacantes</a></li>
+                    <li><a href="foros.html" class="active">Foros</a></li>
+                    <li><a href="recursos.html">Recursos</a></li>
+                    <li><a href="valorar.html">Valorar Empresas</a></li>
+                    <li><a href="perfil.html">Mi Perfil</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="header-right">
+            <div class="avatar-circle"></div>
+            <span class="user-label">Postulante</span>
+        </div>
+    </header>
+
+    <main class="container" style="max-width: 900px; margin: 0 auto;">
+        
+        <!-- Contenedor Principal del Foro -->
+        <article id="detalle-foro-container" style="background: var(--blanco); padding: 40px; border-radius: 8px; border: 1px solid var(--gris-borde); box-shadow: 0 4px 6px rgba(0,0,0,0.05); margin-bottom: 40px;">
+            <!-- La info se inyecta desde script.js -->
+            <p>Cargando información del foro...</p>
+        </article>
+
+        <!-- Sección de Comentarios -->
+        <section style="background: var(--blanco); padding: 40px; border-radius: 8px; border: 1px solid var(--gris-borde); box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+            <h3 style="font-size: 1.8rem; margin-bottom: 25px; border-bottom: 2px solid var(--azul-jobboost); padding-bottom: 10px; display: inline-block;">Comentarios</h3>
+            
+            <div id="comentarios-lista" style="margin-bottom: 40px;">
+                <!-- Comentarios inyectados desde script.js -->
+                <p style="color:#888;">Cargando comentarios...</p>
+            </div>
+
+            <div style="background: #f0f4ff; padding: 25px; border-radius: 8px; border: 1px solid #dbeafe;">
+                <h4 style="margin-bottom: 15px; color: var(--azul-jobboost);">Agregar un comentario</h4>
+                <form id="form-comentario">
+                    <textarea id="comentario-mensaje" rows="4" required placeholder="Escribe tu comentario o respuesta aquí..." style="width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; margin-bottom: 15px; font-family: inherit; resize: vertical;"></textarea>
+                    <button type="submit" class="btn-primary" style="width: 100%;">Publicar Comentario</button>
+                    <div id="estado-comentario" style="margin-top: 10px; font-weight: bold; text-align: center;"></div>
+                </form>
+            </div>
+        </section>
+
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="foros.html" style="color: var(--azul-jobboost); text-decoration: none; font-weight: bold;"><i class="fa-solid fa-arrow-left"></i> Volver a los Foros</a>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

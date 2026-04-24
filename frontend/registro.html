@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBoost - Crear Cuenta</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="login-body">
+
+    <main class="login-container">
+        <div class="login-box">
+            
+            <div class="login-header">
+                <h1 class="logo" style="margin-bottom: 10px;"><span>●</span> JobBoost</h1>
+                <h2 style="font-size: 1.8rem; margin-bottom: 5px;">Empieza en JobBoost</h2>
+                <p style="color: #666; font-size: 0.9rem; margin-bottom: 25px;">Crea tu cuenta para acceder a las mejores ofertas.</p>
+            </div>
+
+            <form id="form-registro" class="login-form">
+                <div class="input-group">
+                    <label for="reg-nombre">Nombre</label>
+                    <input type="text" id="reg-nombre" placeholder="Tu nombre completo" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="reg-documento">Documento (DUI)</label>
+                    <input type="text" id="reg-documento" placeholder="00000000-0" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="reg-carnet">Carnet Estudiantil</label>
+                    <input type="text" id="reg-carnet" placeholder="Número de carnet" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="reg-email">Correo electrónico</label>
+                    <input type="email" id="reg-email" placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="reg-password">Contraseña</label>
+                    <input type="password" id="reg-password" placeholder="Crea una contraseña" required>
+                </div>
+
+                <div id="reg-mensaje" style="text-align:center; margin-bottom: 10px; color: green; font-weight: 500;"></div>
+                <button type="button" id="btn-registro" class="btn-primary btn-block" style="margin-top: 15px;">
+                    Registrarse
+                </button>
+            </form>
+
+            <footer class="login-footer">
+                <p>Ya tienes cuenta? <a href="login.html">Inicia sesión aquí!</a></p>
+            </footer>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

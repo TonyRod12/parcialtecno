@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBoost - Detalle de Vacante</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <a href="index.html" class="logo"><span>●</span> JobBoost</a>
+        </div>
+
+        <div class="header-center">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="vacantes.html" class="active">Vacantes</a></li>
+                    <li><a href="foros.html">Foros</a></li>
+                    <li><a href="recursos.html">Recursos</a></li>
+                    <li><a href="valorar.html">Valorar Empresas</a></li>
+                    <li><a href="perfil.html">Mi Perfil</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="header-right">
+            <div class="avatar-circle"></div>
+            <span class="user-label">Postulante</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="vacancy-detail-card" style="text-align: center;">
+            <div style="background: white; padding: 50px; border-radius: 12px; border: 1px solid #ddd; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+                
+                <h1 id="detalle-titulo" style="font-size: 2.2rem; color: #333;">
+                    Cargando...
+                </h1>
+                
+                <div style="margin-top: 15px; color: #666; font-size: 1.1rem;" id="detalle-metadata">
+                </div>
+
+                <hr style="width: 100px; margin: 30px auto; border: 2px solid var(--azul-jobboost); border-radius: 2px;">
+
+                <div class="functions-content">
+                    <h2 style="margin-bottom: 20px; font-size: 1.5rem; font-weight: bold;">Descripción y Requisitos</h2>
+                    <p id="detalle-descripcion" style="max-width: 600px; margin: 0 auto 40px; font-size: 1.1rem; color: #555; line-height: 1.8; white-space: pre-wrap;">
+                        Cargando información...
+                    </p>
+                </div>
+
+                <div class="action-area">
+                    <button id="btn-aplicar-vacante" class="btn-primary" style="padding: 15px 60px; font-size: 1.1rem;">
+                        Aplicar a esta vacante
+                    </button>
+                    
+                    <div style="margin-top: 25px;">
+                        <a href="vacantes.html" style="text-decoration: none; color: #666; font-size: 0.9rem;">
+                            <i class="fa-solid fa-arrow-left"></i> Volver al listado
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

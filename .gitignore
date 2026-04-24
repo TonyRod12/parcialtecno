@@ -1,0 +1,17 @@
+# Dependencias (lo más pesado)
+node_modules/
+
+# Producción / Compilación
+dist/
+build/
+
+# Variables de entorno (¡SECRETOS! Nunca se suben)
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db

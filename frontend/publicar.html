@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBoost - Publicar Empleo</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <a href="index.html" class="logo"><span>●</span> JobBoost</a>
+        </div>
+
+        <div class="header-center">
+            <nav>
+                <ul>
+                    <li><a href="index-empresa.html">Inicio</a></li>
+                    <li><a href="publicar.html" class="active">Publicar Empleo</a></li>
+                    <li><a href="solicitudes.html">Solicitudes</a></li>
+                    <li><a href="gestion-empresa.html">Valorar Empresas</a></li>
+                    <li><a href="perfil-empresa.html">Mi Perfil</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="header-right">
+            <div class="avatar-circle" style="border: 2px solid #2ecc71;"></div>
+            <span class="user-label">empresa</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 style="text-align: center; font-size: 2.5rem; font-weight: bold; margin-bottom: 40px;">Publicar Empleo</h1>
+
+        <section style="background: white; padding: 50px; border: 1px solid #eee; border-radius: 4px; max-width: 900px; margin: 0 auto;">
+            
+            <form id="form-publicar" class="profile-form">
+                
+                <div class="input-group" style="margin-bottom: 25px;">
+                    <label style="font-weight: 500; margin-bottom: 8px; display: block;">Titulo</label>
+                    <input type="text" id="pub-titulo" placeholder="Desarrollador BackEnd" style="width: 100%; padding: 15px; border: 1px solid #ddd; border-radius: 4px; font-size: 1.1rem;">
+                </div>
+
+                <div class="input-group" style="margin-bottom: 25px;">
+                    <label style="font-weight: 500; margin-bottom: 8px; display: block;">ID Empresa</label>
+                    <input type="number" id="pub-id-empresa" placeholder="ID numérico de la empresa" style="width: 100%; padding: 15px; border: 1px solid #ddd; border-radius: 4px; font-size: 1.1rem;">
+                </div>
+
+                <div class="input-group" style="margin-bottom: 25px;">
+                    <label style="font-weight: 500; margin-bottom: 8px; display: block;">Ubicación</label>
+                    <input type="text" id="pub-ubicacion" placeholder="Santa Ana, Bypass" style="width: 100%; padding: 15px; border: 1px solid #ddd; border-radius: 4px; font-size: 1.1rem;">
+                </div>
+
+                <div class="input-group" style="margin-bottom: 25px;">
+                    <label style="font-weight: 500; margin-bottom: 8px; display: block;">Descripción</label>
+                    <textarea rows="4" id="pub-descripcion" placeholder="Justo sodales nunc proin dictumst est quam..." style="width: 100%; padding: 15px; border: 1px solid #ddd; border-radius: 4px; font-size: 1.1rem; font-family: inherit; resize: vertical;"></textarea>
+                </div>
+
+                <div class="input-group" style="margin-bottom: 25px;">
+                    <label style="font-weight: 500; margin-bottom: 8px; display: block;">Requisitos</label>
+                    <textarea rows="4" id="pub-requisitos" placeholder="Justo sodales nunc proin dictumst est quam" style="width: 100%; padding: 15px; border: 1px solid #ddd; border-radius: 4px; font-size: 1.1rem; font-family: inherit; resize: vertical;"></textarea>
+                </div>
+
+                <div class="input-group" style="margin-bottom: 25px;">
+                    <label style="font-weight: 500; margin-bottom: 8px; display: block;">Tipo de Contrato</label>
+                    <select id="pub-tipo-contrato" style="width: 100%; padding: 15px; border: 1px solid #ddd; border-radius: 4px; font-size: 1.1rem;">
+                        <option value="tiempo_completo">Tiempo Completo</option>
+                        <option value="medio_tiempo">Medio Tiempo</option>
+                        <option value="contrato">Contrato</option>
+                        <option value="practicas">Prácticas</option>
+                    </select>
+                </div>
+
+                <div class="input-group" style="margin-bottom: 40px;">
+                    <label style="font-weight: 500; margin-bottom: 8px; display: block;">Modalidad</label>
+                    <select id="pub-modalidad" style="width: 100%; padding: 15px; border: 1px solid #ddd; border-radius: 4px; font-size: 1.1rem;">
+                        <option value="presencial">Presencial</option>
+                        <option value="remoto">Remoto</option>
+                        <option value="hibrido">Híbrido</option>
+                    </select>
+                </div>
+
+                <div id="pub-mensaje" style="text-align:center; margin-bottom: 15px; color: green; font-weight: 500;"></div>
+
+                <div style="text-align: center;">
+                    <button type="submit" id="btn-publicar" class="btn-primary" style="width: 300px; padding: 12px; font-size: 1.2rem; border-radius: 8px;">
+                        Publicar
+                    </button>
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

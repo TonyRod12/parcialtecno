@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBoost - Foros de Discusión</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <a href="index.html" class="logo"><span>●</span> JobBoost</a>
+        </div>
+
+        <div class="header-center">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="vacantes.html">Vacantes</a></li>
+                    <li><a href="foros.html" class="active">Foros</a></li>
+                    <li><a href="recursos.html">Recursos</a></li>
+                    <li><a href="valorar.html">Valorar Empresas</a></li>
+                    <li><a href="perfil.html">Mi Perfil</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="header-right">
+            <div class="avatar-circle"></div>
+            <span class="user-label">Postulante</span>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <div class="forum-top-bar" style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 40px;">
+            <h1 style="font-size: 2.5rem; font-weight: bold;">Foros</h1>
+            <a href="#" class="create-forum-link" id="btn-abrir-modal-foro" style="color: var(--azul-jobboost); text-decoration: none; font-weight: 500;">
+                <i class="fa-solid fa-plus-circle"></i> Crear foro
+            </a>
+        </div>
+
+        <section class="forum-list">
+            <div id="foros-estado" style="text-align:center; color:#666; margin-bottom: 20px;"></div>
+            <div id="foros-lista"></div>
+        </section>
+
+    </main>
+
+    <!-- Modal para Crear Foro -->
+    <div id="modal-crear-foro" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close-modal" id="btn-cerrar-modal-foro">&times;</span>
+            <h2>Crear Nuevo Foro</h2>
+            <form id="form-crear-foro" style="margin-top: 20px;">
+                <div class="input-group">
+                    <label for="foro-titulo">Título del Foro</label>
+                    <input type="text" id="foro-titulo" required placeholder="Ej: Consejos para entrevistas de trabajo">
+                </div>
+                <div class="input-group">
+                    <label for="foro-contenido">Contenido</label>
+                    <textarea id="foro-contenido" rows="5" required placeholder="Escribe aquí tu tema a discutir..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%; margin-top: 10px;">Publicar Foro</button>
+                <div id="foro-crear-estado" style="text-align:center; margin-top: 10px;"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

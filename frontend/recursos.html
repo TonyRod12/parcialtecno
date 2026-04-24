@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBoost - Recursos Profesionales</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <a href="index.html" class="logo"><span>●</span> JobBoost</a>
+        </div>
+
+        <div class="header-center">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="vacantes.html">Vacantes</a></li>
+                    <li><a href="foros.html">Foros</a></li>
+                    <li><a href="recursos.html" class="active">Recursos</a></li>
+                    <li><a href="valorar.html">Valorar Empresas</a></li>
+                    <li><a href="perfil.html">Mi Perfil</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="header-right">
+            <div class="avatar-circle"></div>
+            <span class="user-label">Postulante</span>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <div class="forum-top-bar" style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 40px;">
+            <h1 style="font-size: 2.5rem; font-weight: bold;">Recursos</h1>
+            <a href="#" style="color: var(--azul-jobboost); text-decoration: none; font-weight: 500;">
+                <i class="fa-solid fa-file-circle-plus"></i> Publicar recursos
+            </a>
+        </div>
+
+        <section class="resources-list">
+            
+            <article class="resource-box" onclick="window.location.href='recurso-cv-harvard.html'" style="cursor: pointer; transition: transform 0.2s;">
+                <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 10px;">
+                    <i class="fa-solid fa-file-lines" style="font-size: 2rem; color: var(--azul-jobboost);"></i>
+                    <h3 style="font-size: 1.6rem; color: #333;">Cómo crear un CV (Formato Harvard)</h3>
+                </div>
+                <p style="color: #666; font-size: 1.1rem; line-height: 1.6;">
+                    Aprende a crear un currículum impactante que comunique tus habilidades y experiencia de manera eficaz ante los reclutadores siguiendo el estándar de Harvard.
+                </p>
+                <div style="margin-top: 15px;">
+                    <a href="recurso-cv-harvard.html" style="color: var(--azul-jobboost); font-size: 0.9rem; font-weight: bold; text-decoration: none;">
+                        Leer guía completa <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Placeholder Próximamente -->
+            <article class="resource-box" style="background: #fafafa; border: 2px dashed #ccc; cursor: default; box-shadow: none;">
+                <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 10px;">
+                    <i class="fa-solid fa-person-digging" style="font-size: 2rem; color: #999;"></i>
+                    <h3 style="font-size: 1.6rem; color: #666;">Creando más recursos para ti...</h3>
+                </div>
+                <p style="color: #888; font-size: 1.1rem; line-height: 1.6;">
+                    Estamos trabajando arduamente en nuevas plantillas, guías de entrevistas y simuladores de pruebas técnicas.
+                </p>
+                <div style="margin-top: 15px;">
+                    <span style="color: #999; font-size: 0.9rem; font-weight: bold; font-style: italic;">
+                        ¡Próximamente disponibles para descargar!
+                    </span>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBoost - Iniciar Sesión</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="login-body">
+
+    <main class="login-container">
+        <div class="login-box">
+            
+            <div class="login-header">
+                <h1 class="logo" style="margin-bottom: 10px;"><span>●</span> JobBoost</h1>
+                <h2>Iniciar Sesión</h2>
+                <p>Bienvenido de nuevo, postulante.</p>
+            </div>
+
+            <form class="login-form">
+                <div class="input-group">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Contraseña</label>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                </div>
+
+                <button type="button" id="btn-login" class="btn-primary btn-block">
+                    Entrar <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                </button>
+            </form>
+
+            <footer class="login-footer">
+                <p>¿No tienes cuenta? <a href="registro.html">Regístrate aquí</a></p>
+                <p><a href="#" class="forgot-password">¿Olvidaste tu contraseña?</a></p>
+            </footer>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

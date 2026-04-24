@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBoost - Listado de Vacantes</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <a href="index.html" class="logo"><span>●</span> JobBoost</a>
+        </div>
+
+        <div class="header-center">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="vacantes.html" class="active">Vacantes</a></li>
+                    <li><a href="foros.html">Foros</a></li>
+                    <li><a href="recursos.html">Recursos</a></li>
+                    <li><a href="valorar.html">Valorar Empresas</a></li>
+                    <li><a href="perfil.html">Mi Perfil</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="header-right">
+            <div class="avatar-circle"></div>
+            <span class="user-label">Postulante</span>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <h1 style="margin-bottom: 20px; font-size: 2rem;">Vacantes Disponibles</h1>
+
+        <div style="display: flex; gap: 10px; margin-bottom: 30px;" class="search-bar-container">
+            <input type="text" id="vacantes-buscar" placeholder="Buscar por título..." style="flex:1; padding: 12px 16px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem;">
+            <button id="btn-buscar-vacante" class="btn-primary" style="padding: 12px 24px;">
+                <i class="fa-solid fa-magnifying-glass"></i> Buscar
+            </button>
+        </div>
+
+        <div id="vacantes-estado" style="text-align:center; color:#666; margin-bottom: 20px;"></div>
+        <div id="vacantes-lista"></div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

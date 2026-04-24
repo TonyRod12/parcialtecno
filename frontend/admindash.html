@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBoost - Admin Vacantes</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body style="display: flex; background-color: #f8faff; margin: 0; min-height: 100vh;">
+
+    <aside style="width: 250px; background: white; border-right: 1px solid #eef2f6; display: flex; flex-direction: column; position: fixed; height: 100vh;">
+        <div style="padding: 30px;">
+            <a href="index.html" class="logo" style="font-size: 1.5rem;"><span>●</span> JobBoost</a>
+        </div>
+
+        <nav style="flex: 1; padding: 0 20px;">
+            <ul style="list-style: none;">
+                <li style="margin-bottom: 10px;">
+                    <a href="admin-dashboard.html" style="text-decoration: none; color: #666; display: flex; align-items: center; gap: 10px; padding: 12px 15px;">
+                         Dashboard
+                    </a>
+                </li>
+                <li style="margin-bottom: 10px;">
+                    <a href="admin-vacantes.html" class="btn-primary" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: 8px;">
+                        Vacantes
+                    </a>
+                </li>
+                <li style="margin-bottom: 10px;">
+                    <a href="#" style="text-decoration: none; color: #666; display: flex; align-items: center; gap: 10px; padding: 12px 15px;">
+                        Foros
+                    </a>
+                </li>
+                <li style="margin-bottom: 10px;">
+                    <a href="#" style="text-decoration: none; color: #666; display: flex; align-items: center; gap: 10px; padding: 12px 15px;">
+                        Empresas
+                    </a>
+                </li>
+                <li style="margin-bottom: 10px;">
+                    <a href="#" style="text-decoration: none; color: #666; display: flex; align-items: center; gap: 10px; padding: 12px 15px;">
+                        Usuarios
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <div style="padding: 20px; border-top: 1px solid #eee;">
+            <a href="bienvenida.html" style="text-decoration: none; color: #333; font-weight: 500;">
+                Salir
+            </a>
+        </div>
+    </aside>
+
+    <main style="margin-left: 250px; flex: 1; padding: 30px;">
+        
+        <header style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px;">
+            <h1 style="font-size: 2rem; font-weight: bold; color: #333;">Vacantes</h1>
+            
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <div style="text-align: right;">
+                    <span style="display: block; font-weight: bold; font-size: 0.9rem;">Nombre</span>
+                    <span style="font-size: 0.8rem; color: #888;">Admin</span>
+                </div>
+                <div class="avatar-circle" style="background: #ffcdd2; width: 45px; height: 45px;"></div>
+            </div>
+        </header>
+
+        <section style="background: white; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.02); overflow: hidden; border: 1px solid #eee;">
+            <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                <thead>
+                    <tr style="background-color: #fafbfc; border-bottom: 1px solid #eee;">
+                        <th style="padding: 20px; font-size: 0.9rem; color: #333; font-weight: bold;">ID</th>
+                        <th style="padding: 20px; font-size: 0.9rem; color: #333; font-weight: bold;">Título</th>
+                        <th style="padding: 20px; font-size: 0.9rem; color: #333; font-weight: bold;">Empresa</th>
+                        <th style="padding: 20px; font-size: 0.9rem; color: #333; font-weight: bold;">Fecha</th>
+                    </tr>
+                </thead>
+                <tbody style="color: #666; font-size: 0.9rem;">
+                    <tr style="border-bottom: 1px solid #f8f9fa;">
+                        <td style="padding: 25px 20px;">00001</td>
+                        <td style="padding: 25px 20px;">Desarrollador BackEnd</td>
+                        <td style="padding: 25px 20px;">BAC credomatic</td>
+                        <td style="padding: 25px 20px;">14 feb 2026</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #f8f9fa;">
+                        <td style="padding: 25px 20px;">00002</td>
+                        <td style="padding: 25px 20px;">Motorista</td>
+                        <td style="padding: 25px 20px;">Diana</td>
+                        <td style="padding: 25px 20px;">14 feb 2026</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #f8f9fa;">
+                        <td style="padding: 25px 20px;">00003</td>
+                        <td style="padding: 25px 20px;">Analista de datos</td>
+                        <td style="padding: 25px 20px;">Dollarcity</td>
+                        <td style="padding: 25px 20px;">14 feb 2026</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #f8f9fa;">
+                        <td style="padding: 25px 20px;">00004</td>
+                        <td style="padding: 25px 20px;">Cajero</td>
+                        <td style="padding: 25px 20px;">Dollarcity</td>
+                        <td style="padding: 25px 20px;">14 feb 2026</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #f8f9fa;">
+                        <td style="padding: 25px 20px;">00005</td>
+                        <td style="padding: 25px 20px;">Vendedor</td>
+                        <td style="padding: 25px 20px;">Siman</td>
+                        <td style="padding: 25px 20px;">14 feb 2026</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #f8f9fa;">
+                        <td style="padding: 25px 20px;">00006</td>
+                        <td style="padding: 25px 20px;">Diseñador grafico</td>
+                        <td style="padding: 25px 20px;">Alpina</td>
+                        <td style="padding: 25px 20px;">14 feb 2026</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
